@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Pada garis bilangan suhu, Kota A berada pada −6°C dan Kota B pada +4°C. Pernyataan yang benar adalah …",
+    "opsi": [
+      "Suhu Kota A 2°C lebih rendah daripada Kota B",
+      "Suhu Kota A 10°C lebih rendah daripada Kota B",
+      "Suhu Kota A 10°C lebih tinggi daripada Kota B",
+      "Suhu Kota A 2°C lebih tinggi daripada Kota B"
+    ],
+    "jawaban": "Suhu Kota A 10°C lebih rendah daripada Kota B"
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Kapal selam berada pada kedalaman 125 m di bawah permukaan laut, sedangkan penyelam berada pada kedalaman 18 m di bawah permukaan laut. Jika permukaan laut dinyatakan 0, notasi yang tepat adalah …",
+    "opsi": [
+      "−125 > −18",
+      "−125 < −18",
+      "+125 < +18",
+      "−18 < −125"
+    ],
+    "jawaban": "−125 < −18"
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Perhatikan data suhu lima kota berikut saat musim dingin: Kota P (−8°C), Q (−15°C), R (−3°C), S (−11°C), dan T (2°C). Urutan kota dari yang bersuhu paling dingin adalah …",
+    "opsi": [
+      "Q, S, P, R, T",
+      "T, R, P, S, Q",
+      "S, Q, P, R, T",
+      "Q, P, S, R, T"
+    ],
+    "jawaban": "Q, S, P, R, T"
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Sebuah lift berada di lantai 3. Lift turun 7 lantai, lalu naik 4 lantai. Posisi akhir lift adalah …",
+    "opsi": [
+      "Lantai 0",
+      "Lantai 1",
+      "Lantai −1",
+      "Lantai −2"
+    ],
+    "jawaban": "Lantai 0"
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Kapal mula-mula berada pada koordinat 0 km. Kapal bergerak 8 km ke timur, 13 km ke barat, lalu 6 km ke timur. Posisi akhirnya terhadap titik awal adalah …",
+    "opsi": [
+      "3 km di timur",
+      "1 km di timur",
+      "1 km di barat",
+      "3 km di barat"
+    ],
+    "jawaban": "1 km di timur"
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Dalam kuis Matematika, jawaban benar mendapat +4, salah −2, dan kosong −1. Rina menjawab 15 soal benar, 3 salah, dan 2 kosong. Skor Rina adalah …",
+    "opsi": [
+      "48",
+      "52",
+      "54",
+      "56"
+    ],
+    "jawaban": "52"
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Panitia memiliki 36 kotak susu dan 48 kotak biskuit. Semua akan dibagi ke dalam paket identik sebanyak mungkin tanpa sisa. Banyak paket maksimum adalah …",
+    "opsi": [
+      "6",
+      "8",
+      "12",
+      "16"
+    ],
+    "jawaban": "12"
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Sebuah pohon faktor menunjukkan 60 = 2 × 2 × 3 × 5. Bentuk faktorisasi prima 60 yang benar adalah …",
+    "opsi": [
+      "2² × 3 × 5",
+      "2 × 3² × 5",
+      "2² × 3² × 5",
+      "2³ × 3 × 5"
+    ],
+    "jawaban": "2² × 3 × 5"
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Pasien A minum vitamin setiap 6 jam dan pasien B setiap 8 jam. Keduanya minum bersama pada pukul 06.00. Mereka akan minum bersama lagi setelah …",
+    "opsi": [
+      "12 jam",
+      "18 jam",
+      "24 jam",
+      "48 jam"
+    ],
+    "jawaban": "24 jam"
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Bakti sosial menyediakan 72 kg beras dan 48 liter minyak. Semua akan dibuat menjadi paket identik sebanyak mungkin tanpa sisa. Banyak paket maksimum adalah …",
+    "opsi": [
+      "12",
+      "18",
+      "24",
+      "36"
+    ],
+    "jawaban": "24"
+  },
+  {
+    "id": 11,
+    "pertanyaan": "Suhu awal adonan es krim −4°C. Mesin pendingin menurunkan suhu 3°C setiap 5 menit. Setelah 4 kali penurunan, suhu adonan menjadi …",
+    "opsi": [
+      "−7°C",
+      "−12°C",
+      "−16°C",
+      "−20°C"
+    ],
+    "jawaban": "−16°C"
+  },
+  {
+    "id": 12,
+    "pertanyaan": "Saldo rekening Dita mula-mula Rp250.000. Ia menyetor Rp175.000, menarik Rp90.000, lalu mentransfer Rp65.000. Saldo akhirnya adalah …",
+    "opsi": [
+      "Rp250.000",
+      "Rp270.000",
+      "Rp290.000",
+      "Rp320.000"
+    ],
+    "jawaban": "Rp270.000"
+  },
+  {
+    "id": 13,
+    "pertanyaan": "Untuk parsel tersedia 35 apel dan 50 jeruk. Setiap parsel harus berisi jumlah apel yang sama dan jumlah jeruk yang sama. Jika dibuat 7 parsel, sisa buah yang tidak terpakai adalah …",
+    "opsi": [
+      "1 apel dan 1 jeruk",
+      "0 apel dan 1 jeruk",
+      "0 apel dan 0 jeruk",
+      "1 apel dan 2 jeruk"
+    ],
+    "jawaban": "0 apel dan 1 jeruk"
+  },
+  {
+    "id": 14,
+    "pertanyaan": "Tiga lampu hias berkedip setiap 4 menit, 6 menit, dan 8 menit. Jika sekarang berkedip bersama, ketiganya akan berkedip bersama untuk ketiga kalinya (termasuk saat sekarang sebagai pertama) pada menit ke- …",
+    "opsi": [
+      "12",
+      "24",
+      "36",
+      "48"
+    ],
+    "jawaban": "48"
+  },
+  {
+    "id": 15,
+    "pertanyaan": "Pada garis kedalaman laut, kapal selam berada di −40 m, penyelam di −12 m, dan terumbu karang di −25 m. Jarak mutlak kapal selam ke terumbu karang adalah …",
+    "opsi": [
+      "13 m",
+      "15 m",
+      "28 m",
+      "65 m"
+    ],
+    "jawaban": "15 m"
+  },
+  {
+    "id": 16,
+    "pertanyaan": "Kelompok bilangan berikut yang seluruh anggotanya merupakan bilangan rasional adalah …",
+    "opsi": [
+      "√2, π, 0,5",
+      "−3, 0,75, 2/5",
+      "√5, 1/3, 0,2",
+      "π, −7, √9"
+    ],
+    "jawaban": "−3, 0,75, 2/5"
+  },
+  {
+    "id": 17,
+    "pertanyaan": "Sebanyak 3 dari 8 bagian kue diarsir. Bagian yang diarsir dalam bentuk desimal adalah …",
+    "opsi": [
+      "0,375",
+      "0,35",
+      "0,38",
+      "3,8"
+    ],
+    "jawaban": "0,375"
+  },
+  {
+    "id": 18,
+    "pertanyaan": "Pada garis bilangan dari 0 sampai 1, titik P terletak tepat di tengah, Q berada pada 1/4, dan R berada pada 3/4. Nilai titik yang paling dekat dengan 0,6 adalah …",
+    "opsi": [
+      "P",
+      "Q",
+      "R",
+      "Ketiganya sama dekat"
+    ],
+    "jawaban": "P"
+  },
+  {
+    "id": 19,
+    "pertanyaan": "Tabel menunjukkan persentase kelulusan empat kelas: VII-A (7/8), VII-B (0,82), VII-C (84%), dan VII-D (5/6). Urutan dari nilai terkecil ke terbesar adalah …",
+    "opsi": [
+      "VII-B, VII-C, VII-D, VII-A",
+      "VII-C, VII-B, VII-D, VII-A",
+      "VII-B, VII-D, VII-C, VII-A",
+      "VII-A, VII-D, VII-C, VII-B"
+    ],
+    "jawaban": "VII-B, VII-D, VII-C, VII-A"
+  },
+  {
+    "id": 20,
+    "pertanyaan": "Pada resi belanja tercatat tepung Rp12.450, gula Rp18.700, dan mentega Rp9.850. Dengan membulatkan setiap harga ke ribuan terdekat, estimasi total belanja adalah …",
+    "opsi": [
+      "Rp39.000",
+      "Rp40.000",
+      "Rp41.000",
+      "Rp42.000"
+    ],
+    "jawaban": "Rp41.000"
+  },
+  {
+    "id": 21,
+    "pertanyaan": "Lahan seluas 3/4 hektare digunakan untuk padi 1/3 hektare dan jagung 1/4 hektare. Luas lahan yang tersisa untuk kolam adalah …",
+    "opsi": [
+      "1/12 ha",
+      "1/6 ha",
+      "1/4 ha",
+      "1/3 ha"
+    ],
+    "jawaban": "1/6 ha"
+  },
+  {
+    "id": 22,
+    "pertanyaan": "Resep untuk 4 porsi memerlukan 2/3 cangkir gula. Banyak gula yang diperlukan untuk 10 porsi adalah …",
+    "opsi": [
+      "1 1/3 cangkir",
+      "1 2/3 cangkir",
+      "2 cangkir",
+      "2 1/3 cangkir"
+    ],
+    "jawaban": "1 2/3 cangkir"
+  },
+  {
+    "id": 23,
+    "pertanyaan": "Pita kain sepanjang 5 1/4 meter dipotong menjadi bagian-bagian yang masing-masing 3/4 meter. Banyak potongan utuh yang diperoleh adalah …",
+    "opsi": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "jawaban": "7"
+  },
+  {
+    "id": 24,
+    "pertanyaan": "Mobil memiliki 18,5 liter bensin. Konsumsi bensin rata-rata 0,5 liter per km. Setelah menempuh 24 km, sisa bensin adalah …",
+    "opsi": [
+      "5,5 L",
+      "6,0 L",
+      "6,5 L",
+      "7,0 L"
+    ],
+    "jawaban": "6,5 L"
+  },
+  {
+    "id": 25,
+    "pertanyaan": "Sebuah toko menawarkan harga awal jaket Rp200.000 dengan dua promo: Toko A memberi diskon 1/4 dari harga awal, sedangkan Toko B memberi diskon 22,5%. Pernyataan yang tepat adalah …",
+    "opsi": [
+      "Toko A lebih murah Rp5.000",
+      "Toko B lebih murah Rp5.000",
+      "Keduanya sama murah",
+      "Toko A lebih murah Rp10.000"
+    ],
+    "jawaban": "Toko A lebih murah Rp5.000"
+  },
+  {
+    "id": 26,
+    "pertanyaan": "Perubahan tinggi muka air waduk selama empat hari dicatat sebagai berikut: Senin −0,4 m; Selasa +0,25 m; Rabu −0,15 m; Kamis +0,1 m. Urutan perubahan dari yang terkecil ke terbesar adalah …",
+    "opsi": [
+      "Senin, Rabu, Kamis, Selasa",
+      "Rabu, Senin, Kamis, Selasa",
+      "Senin, Kamis, Rabu, Selasa",
+      "Selasa, Kamis, Rabu, Senin"
+    ],
+    "jawaban": "Senin, Rabu, Kamis, Selasa"
+  },
+  {
+    "id": 27,
+    "pertanyaan": "Satu jeriken berisi 2,5 liter sirup akan dipindahkan ke botol kecil berkapasitas 0,25 liter. Banyak botol kecil yang dapat diisi penuh adalah …",
+    "opsi": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "jawaban": "10"
+  },
+  {
+    "id": 28,
+    "pertanyaan": "Gaji bulanan Ayah Rp4.800.000. Sebanyak 1/4 digunakan untuk kebutuhan rumah, 1/3 untuk pendidikan, dan sisanya ditabung. Besar tabungan adalah …",
+    "opsi": [
+      "Rp1.600.000",
+      "Rp1.800.000",
+      "Rp2.000.000",
+      "Rp2.400.000"
+    ],
+    "jawaban": "Rp2.000.000"
+  },
+  {
+    "id": 29,
+    "pertanyaan": "Lantai ruangan berukuran 5,8 m × 4,2 m. Dengan menaksir 5,8 ≈ 6 dan 4,2 ≈ 4, luas ruangan diperkirakan …",
+    "opsi": [
+      "20 m²",
+      "22 m²",
+      "24 m²",
+      "26 m²"
+    ],
+    "jawaban": "24 m²"
+  },
+  {
+    "id": 30,
+    "pertanyaan": "Pupuk organik dibuat dari 2,75 kg kompos daun, 1,5 kg sekam, dan 0,85 kg kotoran ternak. Total berat campuran adalah …",
+    "opsi": [
+      "4,10 kg",
+      "4,85 kg",
+      "5,10 kg",
+      "5,25 kg"
+    ],
+    "jawaban": "5,10 kg"
+  },
+  {
+    "id": 31,
+    "pertanyaan": "Poster campuran cat menunjukkan rasio merah : putih = 2 : 3. Makna rasio tersebut adalah …",
+    "opsi": [
+      "Setiap 2 bagian cat merah dicampur dengan 3 bagian cat putih",
+      "Setiap 3 bagian cat merah dicampur dengan 2 bagian cat putih",
+      "Jumlah cat merah selalu 2 liter",
+      "Cat putih 2 liter lebih banyak daripada cat merah"
+    ],
+    "jawaban": "Setiap 2 bagian cat merah dicampur dengan 3 bagian cat putih"
+  },
+  {
+    "id": 32,
+    "pertanyaan": "Tinggi Andi 150 cm dan tinggi Beni 160 cm. Pernyataan yang membedakan selisih dan rasio secara benar adalah …",
+    "opsi": [
+      "Selisih 10 cm dan rasio Andi:Beni = 15:16",
+      "Selisih 10 cm dan rasio Andi:Beni = 16:15",
+      "Selisih 10 cm dan rasio Andi:Beni = 150:10",
+      "Selisih 15 cm dan rasio Andi:Beni = 15:16"
+    ],
+    "jawaban": "Selisih 10 cm dan rasio Andi:Beni = 15:16"
+  },
+  {
+    "id": 33,
+    "pertanyaan": "Denah rumah menggunakan skala 1 : 150. Sebuah ruang pada denah berukuran 4 cm × 3 cm. Luas sebenarnya ruang tersebut adalah …",
+    "opsi": [
+      "27 m²",
+      "36 m²",
+      "54 m²",
+      "72 m²"
+    ],
+    "jawaban": "27 m²"
+  },
+  {
+    "id": 34,
+    "pertanyaan": "Di sebuah permainan, 4 kupon dapat ditukar dengan 12 poin. Jika seorang pemain memiliki 7 kupon, banyak poin yang diperoleh dengan nilai tukar yang sama adalah …",
+    "opsi": [
+      "18",
+      "21",
+      "24",
+      "28"
+    ],
+    "jawaban": "21"
+  },
+  {
+    "id": 35,
+    "pertanyaan": "Tarif taksi terdiri atas biaya awal Rp7.000 dan tambahan Rp3.500 untuk setiap kilometer. Jika biaya perjalanan 5 km adalah Rp24.500, tarif tambahan per km adalah …",
+    "opsi": [
+      "Rp2.500",
+      "Rp3.000",
+      "Rp3.500",
+      "Rp4.000"
+    ],
+    "jawaban": "Rp3.500"
+  },
+  {
+    "id": 36,
+    "pertanyaan": "Resep minuman menggunakan konsentrat dan air dengan rasio 2 : 5. Pasangan takaran yang senilai adalah …",
+    "opsi": [
+      "4 : 8",
+      "6 : 15",
+      "8 : 15",
+      "10 : 20"
+    ],
+    "jawaban": "6 : 15"
+  },
+  {
+    "id": 37,
+    "pertanyaan": "Pada maket gedung berskala 1 : 100, tinggi jendela pada gedung sebenarnya 1,2 m. Tinggi jendela pada maket adalah …",
+    "opsi": [
+      "0,12 cm",
+      "1,2 cm",
+      "12 cm",
+      "120 cm"
+    ],
+    "jawaban": "1,2 cm"
+  },
+  {
+    "id": 38,
+    "pertanyaan": "Grafik jarak terhadap waktu menunjukkan kendaraan A menempuh 120 km dalam 2 jam, sedangkan kendaraan B menempuh 150 km dalam 3 jam. Kesimpulan yang benar adalah …",
+    "opsi": [
+      "A lebih cepat 10 km/jam",
+      "B lebih cepat 10 km/jam",
+      "Kecepatan keduanya sama",
+      "A lebih cepat 20 km/jam"
+    ],
+    "jawaban": "A lebih cepat 10 km/jam"
+  },
+  {
+    "id": 39,
+    "pertanyaan": "Sebuah kantong berisi kelereng merah dan biru dengan rasio merah : biru = 3 : 5. Jika jumlah seluruh kelereng 40, banyak kelereng merah adalah …",
+    "opsi": [
+      "12",
+      "15",
+      "20",
+      "25"
+    ],
+    "jawaban": "15"
+  },
+  {
+    "id": 40,
+    "pertanyaan": "Supermarket menawarkan dua paket deterjen: Paket A berisi 800 g seharga Rp20.000 dan Paket B berisi 1,2 kg seharga Rp28.800. Berdasarkan harga per kilogram, pilihan paling ekonomis adalah …",
+    "opsi": [
+      "Paket A, Rp25.000/kg",
+      "Paket A, Rp24.000/kg",
+      "Paket B, Rp24.000/kg",
+      "Paket B, Rp25.000/kg"
+    ],
+    "jawaban": "Paket B, Rp24.000/kg"
+  }
+]
