@@ -98,10 +98,10 @@
   <!-- KONFIGURASI UJIAN (UBAH DI SINI SAJA)      -->
   <!-- ========================================== -->
   <script>
-    const TOKEN_RESMI = "Matematika8";     // Ganti token ujian di sini
+    const TOKEN_RESMI = "Matematika7";     // Ganti token ujian di sini
     const DURASI_MENIT = 60;             // Lama ujian dalam menit
     const MAX_PELANGGARAN = 3;           // Batas pindah tab sebelum otomatis selesai
-    const API_URL_HASIL = "https://script.google.com/macros/s/AKfycbwAIG76SZPM9HE0JGzr8vaJ1qbescrcsEriJH3zbKBUqXyIaVKQELMfdIx674Xdlne87w/exec";            // Opsional: isi URL /exec Google Apps Script jika mau simpan nilai ke Sheets
+    const API_URL_HASIL = "https://script.google.com/macros/s/AKfycbwAIG76SZPM9HE0JGzr8vaJ1qbescrcsEriJH3zbKBUqXyIaVKQELMfdIx674Xdlne87w/exec";
 
     // State Aplikasi
     let state = {
@@ -192,12 +192,12 @@
       const wadahOpsi = document.getElementById('wadah-opsi');
       wadahOpsi.innerHTML = "";
       s.opsi.forEach(o => {
-        const terpilih = state.jawaban[s.id] === o.key;
+        const terpilih = state.jawaban[s.id] === o;
         const btn = document.createElement('button');
         btn.className = `w-full text-left p-3 rounded-lg border transition ${terpilih ? 'bg-blue-100 border-blue-600 font-semibold' : 'bg-slate-50 border-slate-300 hover:bg-slate-100'}`;
-        btn.innerHTML = o.text;
+        btn.innerHTML = o;
         btn.onclick = () => {
-          state.jawaban[s.id] = o.key;
+          state.jawaban[s.id] = o;
           renderSoal();
           renderGrid();
         };
@@ -301,7 +301,8 @@
       state.soal.forEach(s => {
         const b = Number(s.bobot) || 1;
         totalBobot += b;
-        if (state.jawaban[s.id] === s.kunci) {
+        // Sudah diperbaiki: cocokkan dengan s.jawaban & pastikan siswa sudah memilih jawaban
+        if (state.jawaban[s.id] && state.jawaban[s.id] === s.jawaban) {
           benar++;
           bobotDiperoleh += b;
         }
