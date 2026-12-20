@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Bentuk perkalian berulang dari 5⁴ adalah …",
+    "opsi": [
+      "5 × 4",
+      "5 × 5 × 5 × 5",
+      "4 × 4 × 4 × 4 × 4",
+      "5 + 5 + 5 + 5"
+    ],
+    "jawaban": "5 × 5 × 5 × 5"
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Nilai dari 3⁴ adalah …",
+    "opsi": [
+      "12",
+      "81",
+      "64",
+      "27"
+    ],
+    "jawaban": "81"
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Nilai dari (−2)³ adalah …",
+    "opsi": [
+      "−6",
+      "−4",
+      "−8",
+      "8"
+    ],
+    "jawaban": "−8"
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Pernyataan yang benar tentang 7⁵ adalah …",
+    "opsi": [
+      "7 adalah eksponen dan 5 adalah basis",
+      "7 adalah basis dan 5 adalah eksponen",
+      "7 dan 5 keduanya basis",
+      "7 dan 5 keduanya eksponen"
+    ],
+    "jawaban": "7 adalah basis dan 5 adalah eksponen"
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Bentuk pecahan dari 2⁻³ adalah …",
+    "opsi": [
+      "−1/8",
+      "1/8",
+      "−8",
+      "8"
+    ],
+    "jawaban": "1/8"
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Hasil dari 2³ × 3² adalah …",
+    "opsi": [
+      "36",
+      "48",
+      "72",
+      "96"
+    ],
+    "jawaban": "72"
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Bentuk sederhana dari 5⁷ ÷ 5³ adalah …",
+    "opsi": [
+      "5²",
+      "5³",
+      "5⁴",
+      "5¹⁰"
+    ],
+    "jawaban": "5⁴"
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Nilai dari (2⁵ × 2³) ÷ 2⁴ adalah …",
+    "opsi": [
+      "8",
+      "16",
+      "32",
+      "64"
+    ],
+    "jawaban": "16"
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Jika 4ˣ = 64, nilai x adalah …",
+    "opsi": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "jawaban": "3"
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Bentuk sederhana dari (3²)³ adalah …",
+    "opsi": [
+      "3⁶",
+      "3⁵",
+      "3⁸",
+      "3⁹"
+    ],
+    "jawaban": "3⁶"
+  },
+  {
+    "id": 11,
+    "pertanyaan": "Hasil dari 2⁵ − 2³ adalah …",
+    "opsi": [
+      "8",
+      "16",
+      "24",
+      "32"
+    ],
+    "jawaban": "24"
+  },
+  {
+    "id": 12,
+    "pertanyaan": "Nilai dari 9⁰ adalah …",
+    "opsi": [
+      "1",
+      "0",
+      "9",
+      "−1"
+    ],
+    "jawaban": "1"
+  },
+  {
+    "id": 13,
+    "pertanyaan": "Hasil dari (−3)² + (−2)³ adalah …",
+    "opsi": [
+      "−17",
+      "−1",
+      "1",
+      "17"
+    ],
+    "jawaban": "1"
+  },
+  {
+    "id": 14,
+    "pertanyaan": "Bentuk sederhana dari 7⁶ ÷ 7² adalah …",
+    "opsi": [
+      "7²",
+      "7³",
+      "7⁴",
+      "7⁸"
+    ],
+    "jawaban": "7⁴"
+  },
+  {
+    "id": 15,
+    "pertanyaan": "Nilai dari (−2)⁴ + (−3)² adalah …",
+    "opsi": [
+      "25",
+      "−25",
+      "7",
+      "−7"
+    ],
+    "jawaban": "25"
+  },
+  {
+    "id": 16,
+    "pertanyaan": "Nilai dari 2⁵ adalah …",
+    "opsi": [
+      "10",
+      "16",
+      "32",
+      "64"
+    ],
+    "jawaban": "32"
+  },
+  {
+    "id": 17,
+    "pertanyaan": "Bentuk sederhana dari √72 adalah …",
+    "opsi": [
+      "6√2",
+      "4√3",
+      "3√8",
+      "8√2"
+    ],
+    "jawaban": "6√2"
+  },
+  {
+    "id": 18,
+    "pertanyaan": "Hasil dari √75 ÷ √3 adalah …",
+    "opsi": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "jawaban": "5"
+  },
+  {
+    "id": 19,
+    "pertanyaan": "Sebuah persegi panjang memiliki panjang 3√2 cm dan lebar 2√2 cm. Luasnya adalah …",
+    "opsi": [
+      "6 cm²",
+      "8 cm²",
+      "12 cm²",
+      "12√2 cm²"
+    ],
+    "jawaban": "12 cm²"
+  },
+  {
+    "id": 20,
+    "pertanyaan": "Pasangan panjang sisi yang merupakan tripel Pythagoras adalah …",
+    "opsi": [
+      "(4, 5, 6)",
+      "(5, 12, 13)",
+      "(6, 8, 11)",
+      "(7, 9, 12)"
+    ],
+    "jawaban": "(5, 12, 13)"
+  },
+  {
+    "id": 21,
+    "pertanyaan": "Segitiga siku-siku memiliki hipotenusa 13 cm dan salah satu sisi tegak 5 cm. Panjang sisi tegak lainnya adalah …",
+    "opsi": [
+      "8 cm",
+      "10 cm",
+      "12 cm",
+      "14 cm"
+    ],
+    "jawaban": "12 cm"
+  },
+  {
+    "id": 22,
+    "pertanyaan": "Segitiga siku-siku memiliki alas 6 cm dan tinggi 8 cm. Keliling segitiga tersebut adalah …",
+    "opsi": [
+      "20 cm",
+      "24 cm",
+      "28 cm",
+      "30 cm"
+    ],
+    "jawaban": "24 cm"
+  },
+  {
+    "id": 23,
+    "pertanyaan": "Sebuah tangga panjangnya 10 m disandarkan pada dinding. Kaki tangga berjarak 6 m dari dinding. Tinggi ujung tangga pada dinding adalah …",
+    "opsi": [
+      "6 m",
+      "7 m",
+      "8 m",
+      "9 m"
+    ],
+    "jawaban": "8 m"
+  },
+  {
+    "id": 24,
+    "pertanyaan": "Sebuah taman berbentuk segitiga siku-siku memiliki sisi tegak 9 m dan 12 m. Panjang sisi miringnya adalah …",
+    "opsi": [
+      "15 m",
+      "18 m",
+      "20 m",
+      "21 m"
+    ],
+    "jawaban": "15 m"
+  },
+  {
+    "id": 25,
+    "pertanyaan": "Teorema Pythagoras berlaku pada …",
+    "opsi": [
+      "semua segitiga",
+      "segitiga sama sisi",
+      "segitiga siku-siku",
+      "segitiga sama kaki saja"
+    ],
+    "jawaban": "segitiga siku-siku"
+  },
+  {
+    "id": 26,
+    "pertanyaan": "Pada segitiga PQR siku-siku di Q, PR = 13 cm dan PQ = 5 cm. Panjang QR adalah …",
+    "opsi": [
+      "8 cm",
+      "10 cm",
+      "12 cm",
+      "14 cm"
+    ],
+    "jawaban": "12 cm"
+  },
+  {
+    "id": 27,
+    "pertanyaan": "Bangun gabungan terdiri atas dua segitiga siku-siku yang berbagi sisi tegak. Segitiga pertama memiliki alas 6 cm dan tinggi 8 cm. Sisi miringnya menjadi alas segitiga kedua yang tingginya 5 cm. Panjang sisi miring segitiga kedua adalah …",
+    "opsi": [
+      "10 cm",
+      "5√5 cm",
+      "5√6 cm",
+      "15 cm"
+    ],
+    "jawaban": "5√5 cm"
+  },
+  {
+    "id": 28,
+    "pertanyaan": "Segitiga siku-siku memiliki alas 9 cm dan tinggi 12 cm. Kelilingnya adalah …",
+    "opsi": [
+      "30 cm",
+      "32 cm",
+      "34 cm",
+      "36 cm"
+    ],
+    "jawaban": "36 cm"
+  },
+  {
+    "id": 29,
+    "pertanyaan": "Persamaan Pythagoras yang benar untuk segitiga siku-siku dengan sisi siku-siku a dan b serta hipotenusa c adalah …",
+    "opsi": [
+      "a²+b²=c²",
+      "a+b=c",
+      "a²−b²=c²",
+      "2a+2b=c"
+    ],
+    "jawaban": "a²+b²=c²"
+  },
+  {
+    "id": 30,
+    "pertanyaan": "Pada segitiga PQR siku-siku di Q diketahui PR = 17 cm dan PQ = 8 cm. Panjang QR adalah …",
+    "opsi": [
+      "9 cm",
+      "15 cm",
+      "16 cm",
+      "18 cm"
+    ],
+    "jawaban": "15 cm"
+  },
+  {
+    "id": 31,
+    "pertanyaan": "Kumpulan bilangan yang merupakan tripel Pythagoras adalah …",
+    "opsi": [
+      "(2, 3, 4)",
+      "(6, 8, 10)",
+      "(5, 6, 7)",
+      "(7, 8, 9)"
+    ],
+    "jawaban": "(6, 8, 10)"
+  },
+  {
+    "id": 32,
+    "pertanyaan": "Sebuah segitiga siku-siku memiliki hipotenusa 25 cm dan salah satu sisi siku-siku 7 cm. Sisi siku-siku lainnya adalah …",
+    "opsi": [
+      "18 cm",
+      "20 cm",
+      "24 cm",
+      "26 cm"
+    ],
+    "jawaban": "24 cm"
+  },
+  {
+    "id": 33,
+    "pertanyaan": "Manakah kumpulan yang merupakan tripel Pythagoras?",
+    "opsi": [
+      "(3, 4, 6)",
+      "(8, 10, 12)",
+      "(9, 12, 15)",
+      "(5, 7, 9)"
+    ],
+    "jawaban": "(9, 12, 15)"
+  },
+  {
+    "id": 34,
+    "pertanyaan": "Penyelesaian dari 3x + 5 = 20 adalah …",
+    "opsi": [
+      "x=5",
+      "x=6",
+      "x=7",
+      "x=8"
+    ],
+    "jawaban": "x=5"
+  },
+  {
+    "id": 35,
+    "pertanyaan": "Nilai x yang memenuhi 4x − 3 > 13 adalah …",
+    "opsi": [
+      "x > 4",
+      "x < 4",
+      "x > 2,5",
+      "x < 2,5"
+    ],
+    "jawaban": "x > 4"
+  },
+  {
+    "id": 36,
+    "pertanyaan": "Penyelesaian dari 5x + 7 = 32 adalah …",
+    "opsi": [
+      "x=3",
+      "x=4",
+      "x=5",
+      "x=6"
+    ],
+    "jawaban": "x=5"
+  },
+  {
+    "id": 37,
+    "pertanyaan": "Nilai x dari 3(x − 2) = 15 adalah …",
+    "opsi": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "jawaban": "7"
+  },
+  {
+    "id": 38,
+    "pertanyaan": "Jika 4(x − 3) = 20, nilai x adalah …",
+    "opsi": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "jawaban": "8"
+  },
+  {
+    "id": 39,
+    "pertanyaan": "Penyelesaian dari 5x + 4 = 3x + 18 adalah …",
+    "opsi": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "jawaban": "7"
+  },
+  {
+    "id": 40,
+    "pertanyaan": "Nilai x yang memenuhi 7x − 5 = 4x + 16 adalah …",
+    "opsi": [
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "jawaban": "7"
+  }
+]
